@@ -326,3 +326,59 @@
                     </div>
                 </div>
                 <div class="work-card">
+                                    <div class="work-card">
+                    <div class="work-img-placeholder">Здесь будет фото До/После №3<br>(например, тумба или кресло)</div>
+                    <div class="work-info">
+                        <h4>Прикроватная тумба</h4>
+                        <p><strong>Что сделано:</strong> реставрация сколов шпона, замена направляющих ящика, финишное покрытие шелковисто-матовым маслом.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="estimate">
+            <div class="cta-box">
+                <h2>Узнайте стоимость реставрации</h2>
+                <p>Опишите задачу или напишите сразу в мессенджер — пришлите 2–3 фото мебели, и я назову точную цену и сроки.</p>
+                
+                <form id="leadForm">
+                    <div class="form-group">
+                        <label for="name">Ваше имя</label>
+                        <input type="text" id="name" name="name" placeholder="Например, Анна" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact">Телефон или ссылка на профиль в MAX</label>
+                        <input type="text" id="contact" name="contact" placeholder="+7 (999) 000-00-00" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="task">Что нужно отреставрировать?</label>
+                        <textarea id="task" name="task" rows="3" placeholder="Например: старый деревянный стул, нужно переклеить и обновить лак"></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Отправить заявку</button>
+                </form>
+
+                <div class="messengers">
+                    <a href="https://max.ru" target="_blank" class="btn-outline" onclick="ym(12345678, 'reachGoal', 'click_max')">Написать в MAX</a>
+                    <a href="https://wa.me" target="_blank" class="btn-outline" onclick="ym(12345678, 'reachGoal', 'click_wa')">Написать в WhatsApp</a>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            Мастерская бережной реставрации мебели • Работаем по предварительной договоренности
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('leadForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            if (typeof ym !== 'undefined') {
+                ym(12345678, 'reachGoal', 'form_submit');
+            }
+            alert('Спасибо! Заявка принята. Для быстрой оценки вы также можете отправить фото предмета в мессенджер MAX.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
+
