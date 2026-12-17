@@ -14,26 +14,14 @@
             --accent-hover: #70461E;
             --border: #E6DFD5;
         }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
+        * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             background-color: var(--bg-main);
             color: var(--text-dark);
             line-height: 1.6;
         }
-
-        .container {
-            max-width: 1080px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
+        .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
         header {
             padding: 20px 0;
             border-bottom: 1px solid var(--border);
@@ -41,41 +29,11 @@
             justify-content: space-between;
             align-items: center;
         }
-
-        .logo {
-            font-weight: 700;
-            font-size: 1.2rem;
-            letter-spacing: 0.5px;
-            color: var(--accent);
-        }
-
-        .header-contacts a {
-            text-decoration: none;
-            color: var(--text-dark);
-            font-weight: 600;
-            font-size: 0.95rem;
-        }
-
-        .hero {
-            padding: 70px 0;
-            text-align: center;
-            max-width: 760px;
-            margin: 0 auto;
-        }
-
-        .hero h1 {
-            font-size: 2.4rem;
-            line-height: 1.2;
-            margin-bottom: 20px;
-            font-weight: 700;
-        }
-
-        .hero p {
-            font-size: 1.15rem;
-            color: var(--text-muted);
-            margin-bottom: 32px;
-        }
-
+        .logo { font-weight: 700; font-size: 1.2rem; letter-spacing: 0.5px; color: var(--accent); }
+        .header-contacts a { text-decoration: none; color: var(--text-dark); font-weight: 600; font-size: 0.95rem; }
+        .hero { padding: 70px 0; text-align: center; max-width: 760px; margin: 0 auto; }
+        .hero h1 { font-size: 2.4rem; line-height: 1.2; margin-bottom: 20px; font-weight: 700; }
+        .hero p { font-size: 1.15rem; color: var(--text-muted); margin-bottom: 32px; }
         .btn {
             display: inline-block;
             background-color: var(--accent);
@@ -89,58 +47,16 @@
             cursor: pointer;
             transition: background 0.2s;
         }
-
-        .btn:hover {
-            background-color: var(--accent-hover);
-        }
-
-        .section {
-            padding: 60px 0;
-        }
-
-        .section-title {
-            text-align: center;
-            font-size: 1.8rem;
-            margin-bottom: 40px;
-        }
-
-        .grid-3 {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 24px;
-        }
-
-        .card {
-            background: var(--bg-card);
-            padding: 28px;
-            border-radius: 12px;
-            border: 1px solid var(--border);
-        }
-
-        .card h3 {
-            margin-bottom: 12px;
-            font-size: 1.2rem;
-            color: var(--accent);
-        }
-
-        .card p {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-        }
-
-        .portfolio-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 28px;
-        }
-
-        .work-card {
-            background: var(--bg-card);
-            border-radius: 12px;
-            overflow: hidden;
-            border: 1px solid var(--border);
-        }
-
+        .btn:hover { background-color: var(--accent-hover); }
+        .btn:disabled { opacity: 0.7; cursor: not-allowed; }
+        .section { padding: 60px 0; }
+        .section-title { text-align: center; font-size: 1.8rem; margin-bottom: 40px; }
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+        .card { background: var(--bg-card); padding: 28px; border-radius: 12px; border: 1px solid var(--border); }
+        .card h3 { margin-bottom: 12px; font-size: 1.2rem; color: var(--accent); }
+        .card p { color: var(--text-muted); font-size: 0.95rem; }
+        .portfolio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; }
+        .work-card { background: var(--bg-card); border-radius: 12px; overflow: hidden; border: 1px solid var(--border); }
         .work-img-placeholder {
             height: 220px;
             background-color: #EAE2D6;
@@ -152,28 +68,10 @@
             text-align: center;
             padding: 20px;
         }
-
-        .work-img {
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-            display: block;
-        }
-
-        .work-info {
-            padding: 20px;
-        }
-
-        .work-info h4 {
-            margin-bottom: 8px;
-            font-size: 1.1rem;
-        }
-
-        .work-info p {
-            font-size: 0.9rem;
-            color: var(--text-muted);
-        }
-
+        .work-img { width: 100%; height: 220px; object-fit: cover; display: block; }
+        .work-info { padding: 20px; }
+        .work-info h4 { margin-bottom: 8px; font-size: 1.1rem; }
+        .work-info p { font-size: 0.9rem; color: var(--text-muted); }
         .cta-box {
             background: var(--bg-card);
             border: 1px solid var(--border);
@@ -183,28 +81,10 @@
             margin: 0 auto;
             text-align: center;
         }
-
-        .cta-box h2 {
-            margin-bottom: 12px;
-        }
-
-        .cta-box p {
-            color: var(--text-muted);
-            margin-bottom: 24px;
-        }
-
-        .form-group {
-            margin-bottom: 16px;
-            text-align: left;
-        }
-
-        .form-group label {
-            display: block;
-            font-size: 0.9rem;
-            margin-bottom: 6px;
-            font-weight: 500;
-        }
-
+        .cta-box h2 { margin-bottom: 12px; }
+        .cta-box p { color: var(--text-muted); margin-bottom: 24px; }
+        .form-group { margin-bottom: 16px; text-align: left; }
+        .form-group label { display: block; font-size: 0.9rem; margin-bottom: 6px; font-weight: 500; }
         .form-group input, .form-group textarea {
             width: 100%;
             padding: 12px;
@@ -213,17 +93,16 @@
             font-size: 1rem;
             font-family: inherit;
         }
-
         .messengers {
             margin-top: 24px;
             padding-top: 20px;
             border-top: 1px solid var(--border);
             display: flex;
+            flex-direction: column;
             gap: 12px;
-            justify-content: center;
-            flex-wrap: wrap;
+            align-items: center;
         }
-
+        .messengers-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; width: 100%; }
         .btn-outline {
             display: inline-block;
             padding: 12px 22px;
@@ -234,13 +113,11 @@
             font-weight: 600;
             font-size: 0.95rem;
             transition: all 0.2s;
+            cursor: pointer;
+            background: transparent;
         }
-
-        .btn-outline:hover {
-            background: var(--accent);
-            color: #fff;
-        }
-
+        .btn-outline:hover { background: var(--accent); color: #fff; }
+        .max-hint { font-size: 0.85rem; color: var(--text-muted); }
         footer {
             text-align: center;
             padding: 30px 0;
@@ -249,7 +126,6 @@
             border-top: 1px solid var(--border);
             margin-top: 40px;
         }
-
         @media (max-width: 600px) {
             .hero h1 { font-size: 1.8rem; }
             .cta-box { padding: 24px; }
@@ -263,11 +139,11 @@
             m[i].l=1*new Date();
             for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
             k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-        })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115155661', 'ym');
+        })(window, document,'script','https://yandex.ru', 'ym');
 
         ym(115155661, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
     </script>
-    <noscript><div><img src="https://mc.yandex.ru/watch/115155661" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <noscript><div><img src="https://yandex.ru" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
     <!-- /Yandex.Metrika counter -->
 </head>
 <body>
